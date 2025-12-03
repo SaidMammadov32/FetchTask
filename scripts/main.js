@@ -6,7 +6,7 @@ fetch('http://gadimovsabir-001-site9.mtempurl.com/api/Students').then(response =
         cardsDiv.innerHTML += `
     <div class="col">
                 <div class="card" style="width: 18rem;">
-  <img src="Photo:${student.profilePhoto}" class="card-img-top" alt="...">
+  <img src="${student.profilePhoto}" class="card-img-top" alt="..." style="width: 100%; height: 230px;>
   <div class="card-body">
     <h5 class="card-title">name:${student.name}</h5>
     <p class="card-text">surname:${student.surname}</p>
@@ -19,7 +19,10 @@ fetch('http://gadimovsabir-001-site9.mtempurl.com/api/Students').then(response =
   </ul>
 
   <div class="card-body">
-  <button class="btn btn-primary edit-btn" data-id="${student.id}">Edit</button>
+            <a href="./update.html?id=${student.id}" class="btn btn-outline-primary btn-sm">
+    <i class="bi bi-pen"></i> Edit
+</a>
+
             <button data-id="${student.id}" class="btn btn-danger delete-btn">Delete</button>
         </div>
 </div>
